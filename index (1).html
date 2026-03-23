@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Unique Tailor - Best Tailoring Services</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    header {
+      background: #000;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1521336575822-6da63fb45455');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .offer {
+      color: yellow;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ff6600;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin: 5px;
+    }
+
+    .btn:hover {
+      background: #cc5200;
+    }
+
+    section {
+      padding: 30px 15px;
+      text-align: center;
+    }
+
+    .about h2 {
+      color: #ff6600;
+    }
+
+    .highlight {
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .services {
+      background: #f4f4f4;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      width: 260px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .gallery img {
+      width: 260px;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    .reviews {
+      background: #f9f9f9;
+    }
+
+    .review-box {
+      margin: 15px auto;
+      max-width: 300px;
+      padding: 15px;
+      background: white;
+      border-radius: 10px;
+    }
+
+    .contact {
+      background: #222;
+      color: white;
+    }
+
+    .contact a {
+      color: yellow;
+      text-decoration: none;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 20px;
+    }
+
+    footer {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Unique Tailor ✂️</h1>
+  <p>Foy Sagar Road, Near Kali Mata Mandir</p>
+</header>
+
+<div class="hero">
+  <h2>Perfect Fitting, Perfect Style</h2>
+  <p>Expert Tailoring & Sharpness Services</p>
+  <p class="offer">🔥 Special Offer: Best Stitching at Affordable Price!</p>
+
+  <!-- CALL BUTTON -->
+  <a href="tel:918955882855" class="btn">📞 Call Now</a>
+
+  <!-- WHATSAPP BUTTON (PC + MOBILE WORKING) -->
+  <a href="https://wa.me/8955882855?text=Hello%20I%20want%20tailoring%20service%20from%20Unique%20Tailor" 
+     class="btn" target="_blank">
+     💬 Chat on WhatsApp
+  </a>
+</div>
+
+<section class="about">
+  <h2>Why Choose Unique Tailor ✂️</h2>
+
+  <p class="highlight">
+    Premium Tailoring | Perfect Fitting | Trusted Service
+  </p>
+
+  <p>
+    At <strong>Unique Tailor</strong>, we provide high-quality stitching,
+    perfect fitting, and modern tailoring services.
+  </p>
+
+  <p>
+    We also offer scissor sharpening and metal item sharpening services.
+  </p>
+
+  <p style="color: green; font-weight: bold;">
+    ⭐ 100+ Happy Customers | Fast Service | Affordable Price
+  </p>
+</section>
+
+<section class="services">
+  <div class="card">
+    <h3>👔 Tailoring</h3>
+    <p>Custom stitching for men & women</p>
+  </div>
+
+  <div class="card">
+    <h3>✂️ Alterations</h3>
+    <p>Perfect fitting adjustments</p>
+  </div>
+
+  <div class="card">
+    <h3>🔪 Sharpness</h3>
+    <p>Scissor & knife sharpening</p>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2>Our Work</h2>
+  <img src="https://images.unsplash.com/photo-1520975922284-9f8e3bce4c9c">
+  <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+</section>
+
+<section class="reviews">
+  <h2>Customer Reviews ⭐</h2>
+
+  <div class="review-box">
+    <p>"Very अच्छा fitting और fast service!"</p>
+    <b>- Rahul</b>
+  </div>
+
+  <div class="review-box">
+    <p>"Best tailor in area, highly recommended!"</p>
+    <b>- Aman</b>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Contact Us</h2>
+
+  <p>
+    📞 <a href="tel:918955882855">8955882855</a>
+  </p>
+
+  <p>📍 Foy Sagar Road, Kali Mata Mandir</p>
+</section>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/918955882855?text=Hello%20I%20want%20tailoring%20service" 
+   class="whatsapp" target="_blank">
+   💬
+</a>
+
+<footer>
+  <p>© 2026 Unique Tailor | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
